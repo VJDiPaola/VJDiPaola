@@ -14,6 +14,8 @@ I now run **teamvince**, a Brooklyn AI studio. I’m open to full-time roles in 
 
 **[Gatehouse](https://teamvince.com/gatehouse) · Runner-up, 2026 Zapier AI Builder Contest**<br>This renewal demo uses 12 fictional accounts. In one test, I changed a 22% usage drop to an 18% gain. Gatehouse blocked the plan before a sales rep could approve it.
 
+**[Agent Ontology Kit](https://github.com/VJDiPaola/agent-ontology-kit) · Shared project history for AI assistants**<br>I built this to stop repeating the same corrections across [three coding assistants](https://github.com/VJDiPaola/agent-ontology-kit/blob/c1e9e1ef757cbbc6337130afa00d2a31bb2d12d2/docs/field-guide.md). The kit matches renamed projects, flags conflicting records for review and creates a [shared brief with sources](https://github.com/VJDiPaola/agent-ontology-kit/blob/c1e9e1ef757cbbc6337130afa00d2a31bb2d12d2/example/brief.md).
+
 **[Slate Audit](https://github.com/VJDiPaola/halo/blob/f3c37f044c1446dae5f44222dc68d3c63bb84a66/competition/SUBMISSION.md) · Model fine-tuning and evaluation**<br>I fine-tuned gpt-oss-20b to infer eligibility rules from past decisions. In [one run on 300 fresh synthetic cases](https://slate-audit-halo.lovable.app/#results), the base model averaged 0.619 and my model averaged 0.889.
 
 **[SpendForge](https://github.com/VJDiPaola/SpendForge) · TypeScript and payment APIs**<br>An agent proposes a purchase. [Run the simulation](https://spendforge.vercel.app/missions/atlas-launch-v1) or [read the policy checks](https://github.com/VJDiPaola/SpendForge/blob/13dbcde544e4fac5ff46af430a86a58e302c1f6f/src/lib/decision/policy.ts#L201-L236) that enforce budgets and block duplicates.
